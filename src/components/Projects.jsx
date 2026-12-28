@@ -297,7 +297,10 @@ export default function Projects() {
 
         const col = e % layout.cols;
         const row = Math.floor(e / layout.cols);
-        const cellX = layout.startX + col * (layout.cellW + layout.gap);
+        const itemsInRow = Math.min(layout.cols, PROJECTS.length - row * layout.cols);
+        const rowW = itemsInRow * layout.cellW + (itemsInRow - 1) * layout.gap;
+        const rowStartX = -rowW / 2 + layout.cellW / 2;
+        const cellX = rowStartX + col * (layout.cellW + layout.gap);
         const cellY = layout.startY - row * (layout.cellH + layout.gap);
 
         let opacity = 1;
@@ -503,15 +506,22 @@ export default function Projects() {
                 alt={selectedProject.title}
                 className="w-full aspect-video object-cover bg-black"
               />
-              <div className="p-6">
+              <div className="p-6 space-y-4">
                 <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
                   {selectedProject.description}
                 </p>
-                <ul className="mt-5 grid gap-2 sm:grid-cols-2">
-                  {selectedProject.metrics.map((metric) => (
-                    <li key={metric} className="glass-chip rounded-xl px-3 py-2 text-sm text-white">{metric}</li>
-                  ))}
-                </ul>
+                {selectedProject.metrics && selectedProject.metrics.length > 0 && (
+                  <div className="flex flex-wrap gap-2">
+                    {selectedProject.metrics.map((metric) => (
+                      <span
+                        key={metric}
+                        className="glass-chip-red px-3 py-1 rounded-full text-xs font-mono font-semibold"
+                      >
+                        {metric}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
 
@@ -525,14 +535,25 @@ export default function Projects() {
                 ))}
               </div>
 
-              <a
-                href={selectedProject.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="glass-red px-5 py-2 rounded-full text-white text-xs font-bold uppercase tracking-wider shrink-0"
-              >
-                VIEW ON GITHUB
-              </a>
+              <div className="flex items-center gap-3 shrink-0">
+                {selectedProject.github && (
+                  <a
+                    href={selectedProject.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="glass-chip px-5 py-2 rounded-full text-white text-xs font-bold uppercase tracking-wider shrink-0"
+                  >
+                    GitHub
+                  </a>
+                )}
+                <a
+                  href="#contact"
+                  onClick={() => setSelectedIndex(null)}
+                  className="glass-red px-5 py-2 rounded-full text-white text-xs font-bold uppercase tracking-wider shrink-0"
+                >
+                  DISCUSS PROJECT
+                </a>
+              </div>
             </div>
           </div>
         </div>

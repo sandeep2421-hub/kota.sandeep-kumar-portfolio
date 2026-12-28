@@ -3,12 +3,12 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 const WORDS = [
   { text: 'THE', red: false },
-  { text: 'DEVELOPER', red: true },
+  { text: 'ENGINEER', red: true },
   { text: 'WHO', red: false },
-  { text: 'TURNS', red: false },
-  { text: 'IDEAS', red: true },
-  { text: 'INTO', red: false },
-  { text: 'SOFTWARE', red: true },
+  { text: 'BUILDS', red: false },
+  { text: 'RELIABLE', red: true },
+  { text: 'BACKEND', red: false },
+  { text: 'SYSTEMS', red: true },
 ];
 
 const TENS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];

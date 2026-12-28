@@ -151,7 +151,7 @@ export default function About() {
         {/* Left Column */}
         <div className="lg:col-span-7">
           <p className="text-[#a31515] text-xs sm:text-sm font-bold uppercase tracking-[0.22em] mb-2">
-            Engineer · Developer · Builder
+            VIT Vellore · CSE &apos;27 · Systems
           </p>
           <h2 className="about-heading text-5xl sm:text-6xl md:text-8xl font-black text-white uppercase tracking-tight">
             ABOUT ME.
@@ -161,11 +161,14 @@ export default function About() {
           <div className="red-halo about-copy">
             <div className="glass glass-panel-card rounded-3xl p-5 md:p-12 space-y-7">
               <p className="text-gray-200 text-base md:text-2xl font-medium leading-relaxed">
-                I&apos;m a final-year B.Tech CSE student at VIT Vellore (2027), building backend systems that stay correct under concurrency and failure. My work covers distributed transactions, raw JDBC concurrency engines, low-level caching servers, chunked file storage, and applied AI backends. My research was submitted to IEEE INDICON 2026 (Paper ID 2468).
+                I&apos;m a final-year B.Tech CSE student at VIT Vellore (2027), building backend
+                systems that stay correct under concurrency and failure.
               </p>
 
               <p className="text-gray-400 text-base md:text-xl leading-relaxed">
-                Based in Vellore, Tamil Nadu, India. I focus on reliable services, data integrity, and measurable performance.
+                My work covers distributed transactions, raw JDBC concurrency engines, low-level
+                caching servers, chunked file storage, and applied AI backends. My research was
+                submitted to IEEE INDICON 2026 (Paper ID 2468).
               </p>
 
               <div className="pt-2 space-y-6">
@@ -225,17 +228,17 @@ export default function About() {
                 <div className="relative rounded-xl overflow-hidden aspect-[4/5] bg-[#0b0b0f] ring-1 ring-white/15">
                   <img
                     src="/profile.png"
-                    alt="Kota Sandeep Kumar"
+                    alt="Kota Sandeep Kumar portrait"
                     draggable={false}
                     className="w-full h-full object-cover object-top select-none"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />
                   <div className="absolute bottom-5 left-4 right-4 text-center">
                     <p className="text-white text-xl md:text-2xl font-black uppercase tracking-wider leading-tight">
-                      KOTA SANDEEP KUMAR
+                      <span className="text-red-600">S</span>ANDEEP
                     </p>
                     <p className="text-xs font-mono uppercase tracking-[0.22em] text-red-400 mt-1">
-                      BACKEND &amp; DISTRIBUTED SYSTEMS ENGINEER
+                      BACKEND &amp; SYSTEMS ENGINEER
                     </p>
                   </div>
                 </div>

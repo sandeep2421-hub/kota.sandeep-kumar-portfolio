@@ -71,10 +71,6 @@ export default function Contact() {
         <div className="contact-body">
           {/* Vertically Stacked Quick Contact Cards */}
           <div className="space-y-4 mb-8">
-            <div className="flex flex-wrap gap-3">
-              <a href={CONTACT_INFO.githubUrl} target="_blank" rel="noopener noreferrer" className="glass-chip rounded-full px-5 py-3 text-sm font-bold">GitHub</a>
-              <a href={CONTACT_INFO.linkedinUrl} target="_blank" rel="noopener noreferrer" className="glass-chip rounded-full px-5 py-3 text-sm font-bold">LinkedIn</a>
-            </div>
             <a
               href={CONTACT_INFO.whatsappUrl}
               target="_blank"
@@ -135,9 +131,43 @@ export default function Contact() {
                 <div className="flex items-center gap-2.5">
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                   <span className="text-xs text-emerald-400 font-mono uppercase tracking-wider">
-                    Open To New Projects
+                    Open to SDE / Backend Internships
                   </span>
                 </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2.5 mb-8">
+                <a
+                  href={CONTACT_INFO.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="glass-chip px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider"
+                >
+                  GitHub
+                </a>
+                <a
+                  href={CONTACT_INFO.linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="glass-chip px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider"
+                >
+                  LinkedIn
+                </a>
+                <a
+                  href={CONTACT_INFO.portfolioUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="glass-chip px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider"
+                >
+                  Portfolio
+                </a>
+                <a
+                  href={CONTACT_INFO.resumeUrl}
+                  download={CONTACT_INFO.resumeFilename}
+                  className="glass-chip-red px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider"
+                >
+                  Download Resume
+                </a>
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-6 flex flex-col">

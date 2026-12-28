@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  
+  <defs>
+    <linearGradient id="bg-01s2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070a"/>
+      <stop offset="55%" stop-color="#12060a"/>
+      <stop offset="100%" stop-color="#1f050b"/>
+    </linearGradient>
+    <radialGradient id="glowA-01s2" cx="85%" cy="18%" r="50%">
+      <stop offset="0%" stop-color="#ff1e38" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ff1e38" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB-01s2" cx="15%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#a31515" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#a31515" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-01s2" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ff2a3b" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-01s2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a3b"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg-01s2)"/>
+  <rect width="1280" height="720" fill="url(#grid-01s2)"/>
+  <rect width="1280" height="720" fill="url(#glowA-01s2)"/>
+  <rect width="1280" height="720" fill="url(#glowB-01s2)"/>
+  <rect x="24" y="24" width="1232" height="672" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+  <rect x="24" y="24" width="1232" height="6" rx="3" fill="url(#accent-01s2)"/>
+  <text x="76" y="106" fill="#ff2a3b" font-family="ui-monospace, monospace" font-size="16" font-weight="700" letter-spacing="3">VERIFIED METRICS · 01</text>
+  <text x="76" y="170" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Core Java Inventory Engine</text>
+  <rect x="76" y="198" width="1128" height="1.5" fill="#ffffff" fill-opacity="0.1"/>
+  
+  <g transform="translate(76, 250)">
+    <rect width="554" height="114" rx="20" fill="#0e0b0e" fill-opacity="0.92" stroke="#ff2a3b" stroke-opacity="0.32" stroke-width="1.3"/>
+    <circle cx="38" cy="57" r="7" fill="#ff2a3b"/>
+    <text x="64" y="66" fill="#ffffff" font-family="ui-monospace, monospace" font-size="25" font-weight="700">188,221 CAS attempts</text>
+  </g>
+  <g transform="translate(650, 250)">
+    <rect width="554" height="114" rx="20" fill="#0e0b0e" fill-opacity="0.92" stroke="#ff2a3b" stroke-opacity="0.32" stroke-width="1.3"/>
+    <circle cx="38" cy="57" r="7" fill="#ff2a3b"/>
+    <text x="64" y="66" fill="#ffffff" font-family="ui-monospace, monospace" font-size="25" font-weight="700">2,996 successes</text>
+  </g>
+  <g transform="translate(76, 390)">
+    <rect width="554" height="114" rx="20" fill="#0e0b0e" fill-opacity="0.92" stroke="#ff2a3b" stroke-opacity="0.32" stroke-width="1.3"/>
+    <circle cx="38" cy="57" r="7" fill="#ff2a3b"/>
+    <text x="64" y="66" fill="#ffffff" font-family="ui-monospace, monospace" font-size="25" font-weight="700">0 rollbacks</text>
+  </g>
+  <g transform="translate(650, 390)">
+    <rect width="554" height="114" rx="20" fill="#0e0b0e" fill-opacity="0.92" stroke="#ff2a3b" stroke-opacity="0.32" stroke-width="1.3"/>
+    <circle cx="38" cy="57" r="7" fill="#ff2a3b"/>
+    <text x="64" y="66" fill="#ffffff" font-family="ui-monospace, monospace" font-size="25" font-weight="700">12 unit + 5 MySQL IT</text>
+  </g>
+  <text x="76" y="636" fill="#9ca3af" font-family="ui-monospace, monospace" font-size="16">Core Java 17  ·  Raw JDBC  ·  MySQL</text>
+  <text x="1204" y="636" text-anchor="end" fill="#fda4af" font-family="ui-monospace, monospace" font-size="16" font-weight="700">KOTA SANDEEP KUMAR</text>
+</svg>

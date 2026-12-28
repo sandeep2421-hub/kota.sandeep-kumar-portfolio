@@ -94,7 +94,7 @@ export default function Stats() {
         <div className="stat-light" />
         <div className="stat-rim" />
 
-        <dl className="relative z-[1] grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/20">
+        <dl className="relative z-[1] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-white/20">
           {STATS.map((stat) => (
             <div
               key={stat.label}
@@ -110,7 +110,7 @@ export default function Stats() {
 
               <dd className="stat-fig m-0">
                 <span className="stat-num">0</span>
-                <span className="stat-suffix">{stat.suffix}</span>
+                {stat.suffix && <span className="stat-suffix">{stat.suffix}</span>}
               </dd>
             </div>
           ))}

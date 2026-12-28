@@ -5,22 +5,30 @@ import { TECHNICAL_SKILLS, TECH_STACK } from '../data/portfolioData';
 function TechIcon({ name, color }) {
   const cls = 'w-14 h-14 md:w-16 md:h-16';
   switch (name) {
-    case 'React':
+    case 'Java 17':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
-          <circle cx="32" cy="32" r="5" fill={color} />
-          <ellipse cx="32" cy="32" rx="25" ry="9.5" stroke={color} strokeWidth="2.8" />
-          <ellipse cx="32" cy="32" rx="25" ry="9.5" stroke={color} strokeWidth="2.8" transform="rotate(60 32 32)" />
-          <ellipse cx="32" cy="32" rx="25" ry="9.5" stroke={color} strokeWidth="2.8" transform="rotate(120 32 32)" />
+          <path d="M22 44c6 2.5 16 2.5 22 0M25 50c4.5 1.8 11.5 1.8 16 0" stroke={color} strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M28 36c-3-4 2-6 1-11-1-3-3-5-1-8M36 35c-2.5-3.5 2-5.5 1-10" stroke="#ef4444" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M18 39h24c2 0 4 1.5 4 3.5S44 46 42 46" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
+          <text x="32" y="21" textAnchor="middle" fill={color} fontSize="10" fontWeight="800" fontFamily="monospace">17</text>
         </svg>
       );
-    case 'JavaScript':
+    case 'Spring Boot':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
-          <rect x="8" y="8" width="48" height="48" rx="8" fill={color} />
-          <text x="22" y="47" fill="#09090b" fontSize="24" fontWeight="900" fontFamily="sans-serif">
-            JS
-          </text>
+          <polygon points="32,8 53,20 53,44 32,56 11,44 11,20" stroke={color} strokeWidth="3" strokeLinejoin="round" />
+          <line x1="32" y1="18" x2="32" y2="33" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M23.5 24.5a11 11 0 1 0 17 0" stroke={color} strokeWidth="3.5" strokeLinecap="round" />
+        </svg>
+      );
+    case 'Raw JDBC':
+      return (
+        <svg viewBox="0 0 64 64" className={cls} fill="none">
+          <ellipse cx="32" cy="18" rx="18" ry="6.5" stroke={color} strokeWidth="2.8" />
+          <path d="M14 18v14c0 3.6 8 6.5 18 6.5s18-2.9 18-6.5V18" stroke={color} strokeWidth="2.8" />
+          <path d="M14 32v14c0 3.6 8 6.5 18 6.5s18-2.9 18-6.5V32" stroke={color} strokeWidth="2.8" />
+          <path d="M26 26l4 4-4 4M38 26l-4 4 4 4" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
     case 'Python':
@@ -43,52 +51,75 @@ function TechIcon({ name, color }) {
           <path d="M34 15 21 34.5h9.5l-2 14.5L43 29.5h-9.5l.5-14.5Z" fill="#ffffff" />
         </svg>
       );
-    case 'PostgreSQL':
+    case 'MySQL':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
-          <path
-            d="M44 17c-3.8-3.4-9-4.2-12-3.8-3-.4-8.2.4-12 3.8-5 4.4-5.5 13-3.5 19.5 1.5 4.8 4.4 8 6.8 9.2 1.7.9 3-.2 3-2v-7.5c0-1.5 1.2-2.7 2.7-2.7h6c1.5 0 2.7 1.2 2.7 2.7v7.5c0 1.8 1.3 2.9 3 2 2.4-1.2 5.3-4.4 6.8-9.2 2-6.5 1.5-15.1-3.5-19.5Z"
-            stroke={color}
-            strokeWidth="2.8"
-            strokeLinejoin="round"
-          />
-          <path d="M32 33.5v15.5c0 3 4.5 4.2 5.8 1.2" stroke={color} strokeWidth="2.8" strokeLinecap="round" />
-          <circle cx="25.5" cy="25.5" r="2" fill={color} />
-          <circle cx="38.5" cy="25.5" r="2" fill={color} />
+          <ellipse cx="32" cy="16" rx="18" ry="6" stroke={color} strokeWidth="2.8" />
+          <path d="M14 16v15c0 3.3 8 6 18 6s18-2.7 18-6V16" stroke={color} strokeWidth="2.8" />
+          <path d="M14 31v15c0 3.3 8 6 18 6s18-2.7 18-6V31" stroke={color} strokeWidth="2.8" />
+          <circle cx="23" cy="24" r="2" fill={color} />
+          <circle cx="23" cy="39" r="2" fill={color} />
         </svg>
       );
-    case 'Supabase':
+    case 'Docker':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
-          <path d="M35.5 54c-1.4 1.8-4.2.8-4.2-1.4V34.5h18.8c3 0 4.6 3.5 2.7 5.8L35.5 54Z" fill={color} />
-          <path d="M28.5 10c1.4-1.8 4.2-.8 4.2 1.4v18.1H13.9c-3 0-4.6-3.5-2.7-5.8L28.5 10Z" fill="#24b47e" />
+          <rect x="14" y="26" width="8" height="7" rx="1" fill={color} />
+          <rect x="24" y="26" width="8" height="7" rx="1" fill={color} />
+          <rect x="34" y="26" width="8" height="7" rx="1" fill={color} />
+          <rect x="24" y="17" width="8" height="7" rx="1" fill={color} />
+          <rect x="34" y="17" width="8" height="7" rx="1" fill={color} />
+          <path d="M10 35h40c1 8-6 16-20 16S11 45 10 35Z" stroke={color} strokeWidth="2.8" strokeLinejoin="round" />
+          <path d="M50 35c3-2 6-1 6-1-1 3-3 5-6 5" stroke={color} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
-    case 'SQLite':
+    case 'Git':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
-          <rect x="12" y="10" width="32" height="42" rx="5" stroke={color} strokeWidth="2.8" />
-          <path d="M38 14c8 6 12 16 10 34-6-6-10-14-10-34Z" fill={color} fillOpacity="0.25" stroke={color} strokeWidth="2.4" />
-          <line x1="18" y1="22" x2="34" y2="22" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
-          <line x1="18" y1="30" x2="32" y2="30" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
+          <rect x="14" y="14" width="36" height="36" rx="6" transform="rotate(45 32 32)" fill={color} fillOpacity="0.18" stroke={color} strokeWidth="2.8" />
+          <circle cx="27" cy="24" r="3.5" fill={color} />
+          <circle cx="38" cy="32" r="3.5" fill={color} />
+          <circle cx="27" cy="40" r="3.5" fill={color} />
+          <path d="M27 27.5v9M29.5 26.5l6 3.5" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
         </svg>
       );
-    case 'Three.js':
+    case 'Linux':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
-          <polygon points="32,8 54,48 10,48" stroke={color} strokeWidth="2.4" strokeLinejoin="round" />
-          <polygon points="32,20 43,40 21,40" stroke={color} strokeWidth="2" strokeLinejoin="round" />
-          <line x1="32" y1="8" x2="32" y2="48" stroke={color} strokeWidth="1.6" strokeOpacity="0.65" />
-          <line x1="21" y1="28" x2="43" y2="28" stroke={color} strokeWidth="1.6" strokeOpacity="0.65" />
+          <rect x="10" y="14" width="44" height="36" rx="6" stroke={color} strokeWidth="2.8" />
+          <path d="M20 26l7 6-7 6M31 38h13" stroke={color} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
-    case 'GSAP':
-    default:
+    case 'XGBoost':
+      return (
+        <svg viewBox="0 0 64 64" className={cls} fill="none">
+          <circle cx="32" cy="14" r="4.5" stroke={color} strokeWidth="2.6" />
+          <circle cx="18" cy="32" r="4.5" stroke={color} strokeWidth="2.6" />
+          <circle cx="46" cy="32" r="4.5" stroke={color} strokeWidth="2.6" />
+          <circle cx="12" cy="49" r="3.5" fill={color} />
+          <circle cx="25" cy="49" r="3.5" fill={color} />
+          <circle cx="39" cy="49" r="3.5" fill={color} />
+          <circle cx="52" cy="49" r="3.5" fill={color} />
+          <path d="M29 17.5L21 28.5M35 17.5l8 11M16 36l-3 9.5M20 36l3.5 9.5M44 36l-3.5 9.5M48 36l3 9.5" stroke={color} strokeWidth="2.2" />
+        </svg>
+      );
+    case 'Next.js':
       return (
         <svg viewBox="0 0 64 64" className={cls} fill="none">
           <circle cx="32" cy="32" r="22" stroke={color} strokeWidth="2.8" />
-          <path d="M21 38c3-11 10-17 22-14-4 11-11 17-22 14Z" fill={color} />
-          <circle cx="37" cy="24" r="3" fill="#09090b" />
+          <path d="M23 43V21l22 28" stroke={color} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+          <line x1="41" y1="21" x2="41" y2="33" stroke={color} strokeWidth="3" strokeLinecap="round" />
+        </svg>
+      );
+    case 'Recharts':
+    default:
+      return (
+        <svg viewBox="0 0 64 64" className={cls} fill="none">
+          <path d="M12 50h40M12 50V14" stroke={color} strokeWidth="2.6" strokeLinecap="round" />
+          <rect x="19" y="34" width="6" height="16" rx="1.5" fill={color} fillOpacity="0.65" />
+          <rect x="29" y="24" width="6" height="26" rx="1.5" fill={color} fillOpacity="0.85" />
+          <rect x="39" y="16" width="6" height="34" rx="1.5" fill={color} />
+          <path d="M18 32l11-11 13-6" stroke="#ff2a3b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
   }

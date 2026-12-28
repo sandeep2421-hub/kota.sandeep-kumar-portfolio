@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
+import { ArrowUpRight } from 'lucide-react';
 import { SERVICES } from '../data/portfolioData';
 
 export default function Services() {
@@ -56,7 +57,7 @@ export default function Services() {
             </p>
           </div>
           <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight">
-            SERVICES.
+            WHAT I DO.
           </h2>
           <div className="w-12 h-1 bg-[#a31515] rounded-full mt-4 mx-auto" />
         </div>
@@ -79,6 +80,9 @@ export default function Services() {
                   <h3 className="text-sm sm:text-base md:text-lg font-bold text-white group-hover:text-[#ff334b] transition-colors">
                     {svc.title}
                   </h3>
+                  <p className="text-xs sm:text-sm text-gray-400 mt-1 max-w-xl leading-relaxed">
+                    {svc.summary}
+                  </p>
                   {svc.badge && (
                     <span className="glass-chip-red inline-block mt-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider">
                       {svc.badge}
@@ -87,10 +91,14 @@ export default function Services() {
                 </div>
               </div>
 
+              <div className="relative z-[1] flex items-center justify-end gap-4 shrink-0">
+                <span className="glass-chip w-8 h-8 md:w-11 md:h-11 rounded-full flex items-center justify-center text-gray-300 group-hover:!bg-[#d81e2f] group-hover:!border-[#ff334b] group-hover:!text-white transition-all shrink-0">
+                  <ArrowUpRight size={20} />
+                </span>
+              </div>
             </a>
           ))}
         </div>
-
       </div>
     </section>
   );

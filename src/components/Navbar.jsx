@@ -19,8 +19,8 @@ export default function Navbar() {
           href="/"
           className="group text-white text-2xl font-black uppercase tracking-tight flex items-center whitespace-nowrap shrink-0"
         >
-          <span className="text-red-600 drop-shadow-[0_0_10px_rgba(220,38,38,0.8)]">G</span>
-          <span className="transition-colors duration-300 group-hover:text-red-500">OKUL.</span>
+          <span className="text-red-600 drop-shadow-[0_0_10px_rgba(220,38,38,0.8)]">S</span>
+          <span className="transition-colors duration-300 group-hover:text-red-500">ANDEEP.</span>
         </a>
 
         <div className="hidden md:flex items-center gap-8">
