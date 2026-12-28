@@ -57,7 +57,7 @@ export default function Preloader({ onComplete }) {
     document.fonts?.ready.then(() => bump(55));
     const img1 = new Image();
     img1.onload = img1.onerror = () => bump(75);
-    img1.src = '/media/profile.jpg';
+    img1.src = '/profile.png';
 
     const img2 = new Image();
     img2.onload = img2.onerror = () => bump(90);
@@ -170,7 +170,7 @@ export default function Preloader({ onComplete }) {
         </div>
 
         <div className="flex items-center justify-between text-xs font-mono uppercase tracking-[0.25em] text-gray-500">
-          <span>GOKUL.DEV</span>
+          <span>SANDEEP.DEV</span>
           <span>INITIALIZING EXPERIENCE</span>
         </div>
       </div>

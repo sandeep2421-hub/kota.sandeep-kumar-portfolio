@@ -187,7 +187,7 @@ export default function Hero({ ready = true }) {
     const redBgTex = texLoader.load('/assets/hero-red-bg.jpg');
     redBgTex.colorSpace = THREE.SRGBColorSpace;
     let profileAspect = 0.75;
-    const profileTex = texLoader.load('/media/profile.jpg', (tex) => {
+    const profileTex = texLoader.load('/profile.png', (tex) => {
       if (tex.image && tex.image.width && tex.image.height) {
         profileAspect = tex.image.width / tex.image.height;
         buildShards();
@@ -519,28 +519,28 @@ export default function Hero({ ready = true }) {
             data-hero-reveal
             className="block text-[#ff2a3b] text-xs sm:text-sm font-bold uppercase tracking-[0.25em] mb-3 md:mb-4"
           >
-            CS ENGINEER • INDEPENDENT DEVELOPER
+            VIT VELLORE • BACKEND ENGINEER
           </span>
 
           <h1
             data-hero-reveal
             className="text-white text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-black tracking-tight leading-[0.88] uppercase mb-4 md:mb-5"
           >
-            <span className="text-red-600 drop-shadow-[0_0_16px_rgba(220,38,38,0.65)]">G</span>OKUL
+            <span className="text-red-600 drop-shadow-[0_0_16px_rgba(220,38,38,0.65)]">KOTA</span> SANDEEP KUMAR
           </h1>
 
           <p
             data-hero-reveal
             className="text-base sm:text-xl md:text-2xl uppercase tracking-wider font-extrabold text-white mb-3 md:mb-4"
           >
-            FULL-STACK DEVELOPER <span className="text-[#ff2a3b] mx-1">/</span> AI BUILDER
+            BACKEND &amp; DISTRIBUTED SYSTEMS ENGINEER
           </p>
 
           <p
             data-hero-reveal
             className="text-gray-300 text-sm sm:text-base md:text-lg max-w-xl mb-8 leading-relaxed"
           >
-            Building intelligent software that solves real problems.
+            Building reliable backend systems, concurrent services, and applied AI applications.
           </p>
 
           <div data-hero-reveal className="flex flex-wrap items-center gap-4 sm:gap-5">
@@ -553,6 +553,9 @@ export default function Hero({ ready = true }) {
               className="glass glass-hover rounded-full px-5 py-3 sm:px-7 sm:py-3.5 text-xs sm:text-sm uppercase font-bold tracking-wider text-white inline-flex items-center justify-center"
             >
               Get In Touch
+            </a>
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="glass glass-hover rounded-full px-5 py-3 sm:px-7 sm:py-3.5 text-xs sm:text-sm uppercase font-bold tracking-wider text-white inline-flex items-center justify-center">
+              Download Resume
             </a>
           </div>
         </div>

@@ -5,18 +5,18 @@ export default function Footer() {
         {/* Left */}
         <div className="text-center md:text-left">
           <a href="/" className="text-2xl font-black uppercase tracking-tight inline-block mb-1">
-            <span className="text-red-600 drop-shadow-[0_0_10px_rgba(220,38,38,0.8)]">G</span>
-            <span>OKUL.</span>
+            <span className="text-red-600 drop-shadow-[0_0_10px_rgba(220,38,38,0.8)]">K</span>
+            <span>OTA SANDEEP.</span>
           </a>
           <p className="text-[11px] font-mono tracking-widest uppercase text-gray-400">
-            Full-Stack &amp; AI Developer
+            Backend &amp; Distributed Systems Engineer
           </p>
         </div>
 
         {/* Center */}
         <div className="flex items-center gap-3">
           <a
-            href="https://github.com/gokularun201-creator"
+            href="https://github.com/sandeep2421-hub"
             target="_blank"
             rel="noopener noreferrer"
             className="glass-chip px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform"
@@ -24,7 +24,7 @@ export default function Footer() {
             GitHub
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://linkedin.com/in/kota-sandeep-kumar-a13b8a379"
             target="_blank"
             rel="noopener noreferrer"
             className="glass-chip px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider hover:scale-105 transition-transform"
@@ -53,7 +53,7 @@ export default function Footer() {
             </a>
           </div>
           <p className="text-[11px] font-mono uppercase tracking-wider text-gray-500">
-            © 2026 Gokul. All rights reserved.
+            © 2026 Kota Sandeep Kumar. All rights reserved.
           </p>
         </div>
       </div>

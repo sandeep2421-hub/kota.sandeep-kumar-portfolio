@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import { ArrowUpRight } from 'lucide-react';
 import { SERVICES } from '../data/portfolioData';
 
 export default function Services() {
@@ -57,7 +56,7 @@ export default function Services() {
             </p>
           </div>
           <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight">
-            SERVICES &amp; PRICING.
+            SERVICES.
           </h2>
           <div className="w-12 h-1 bg-[#a31515] rounded-full mt-4 mx-auto" />
         </div>
@@ -88,27 +87,10 @@ export default function Services() {
                 </div>
               </div>
 
-              <div className="relative z-[1] flex items-center justify-between md:justify-end gap-4">
-                <div className="flex flex-col md:items-end gap-1">
-                  <span className="text-[11px] uppercase tracking-wider text-gray-400">
-                    {svc.priceType}
-                  </span>
-                  <span className="glass-chip px-3 py-1 md:px-3.5 rounded-full text-xs sm:text-sm font-black text-white">
-                    {svc.price}
-                  </span>
-                </div>
-
-                <span className="glass-chip w-8 h-8 md:w-11 md:h-11 rounded-full flex items-center justify-center text-gray-300 group-hover:!bg-[#d81e2f] group-hover:!border-[#ff334b] group-hover:!text-white transition-all shrink-0">
-                  <ArrowUpRight size={20} />
-                </span>
-              </div>
             </a>
           ))}
         </div>
 
-        <p className="text-center text-[11px] md:text-xs text-gray-500 mt-6 max-w-4xl mx-auto">
-          *Final pricing depends on features, complexity, timeline and project scope.
-        </p>
       </div>
     </section>
   );

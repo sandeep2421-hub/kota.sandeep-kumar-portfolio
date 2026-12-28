@@ -71,6 +71,10 @@ export default function Contact() {
         <div className="contact-body">
           {/* Vertically Stacked Quick Contact Cards */}
           <div className="space-y-4 mb-8">
+            <div className="flex flex-wrap gap-3">
+              <a href={CONTACT_INFO.githubUrl} target="_blank" rel="noopener noreferrer" className="glass-chip rounded-full px-5 py-3 text-sm font-bold">GitHub</a>
+              <a href={CONTACT_INFO.linkedinUrl} target="_blank" rel="noopener noreferrer" className="glass-chip rounded-full px-5 py-3 text-sm font-bold">LinkedIn</a>
+            </div>
             <a
               href={CONTACT_INFO.whatsappUrl}
               target="_blank"
@@ -187,7 +191,7 @@ export default function Contact() {
                   {submitted && (
                     <div className="flex items-center gap-2 text-emerald-400 text-sm font-medium">
                       <CheckCircle2 size={18} />
-                      <span>Message received! Gokul will get back to you soon.</span>
+                      <span>Message received! Sandeep will get back to you soon.</span>
                     </div>
                   )}
                 </div>

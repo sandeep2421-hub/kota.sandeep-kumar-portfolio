@@ -507,6 +507,11 @@ export default function Projects() {
                 <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
                   {selectedProject.description}
                 </p>
+                <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+                  {selectedProject.metrics.map((metric) => (
+                    <li key={metric} className="glass-chip rounded-xl px-3 py-2 text-sm text-white">{metric}</li>
+                  ))}
+                </ul>
               </div>
             </div>
 
@@ -521,11 +526,12 @@ export default function Projects() {
               </div>
 
               <a
-                href="#contact"
-                onClick={() => setSelectedIndex(null)}
+                href={selectedProject.github}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="glass-red px-5 py-2 rounded-full text-white text-xs font-bold uppercase tracking-wider shrink-0"
               >
-                DISCUSS PROJECT
+                VIEW ON GITHUB
               </a>
             </div>
           </div>

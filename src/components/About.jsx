@@ -161,13 +161,11 @@ export default function About() {
           <div className="red-halo about-copy">
             <div className="glass glass-panel-card rounded-3xl p-5 md:p-12 space-y-7">
               <p className="text-gray-200 text-base md:text-2xl font-medium leading-relaxed">
-                I&apos;m a Computer Science Engineering student and independent developer who builds
-                full-stack and AI-powered software.
+                I&apos;m a final-year B.Tech CSE student at VIT Vellore (2027), building backend systems that stay correct under concurrency and failure. My work covers distributed transactions, raw JDBC concurrency engines, low-level caching servers, chunked file storage, and applied AI backends. My research was submitted to IEEE INDICON 2026 (Paper ID 2468).
               </p>
 
               <p className="text-gray-400 text-base md:text-xl leading-relaxed">
-                I turn ideas into working products, from clean backends and databases to interactive
-                front ends.
+                Based in Vellore, Tamil Nadu, India. I focus on reliable services, data integrity, and measurable performance.
               </p>
 
               <div className="pt-2 space-y-6">
@@ -226,18 +224,18 @@ export default function About() {
 
                 <div className="relative rounded-xl overflow-hidden aspect-[4/5] bg-[#0b0b0f] ring-1 ring-white/15">
                   <img
-                    src="/media/profile.jpg"
-                    alt="Portrait in dark crimson studio lighting"
+                    src="/profile.png"
+                    alt="Kota Sandeep Kumar"
                     draggable={false}
                     className="w-full h-full object-cover object-top select-none"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />
                   <div className="absolute bottom-5 left-4 right-4 text-center">
                     <p className="text-white text-xl md:text-2xl font-black uppercase tracking-wider leading-tight">
-                      <span className="text-red-600">G</span>OKUL
+                      KOTA SANDEEP KUMAR
                     </p>
                     <p className="text-xs font-mono uppercase tracking-[0.22em] text-red-400 mt-1">
-                      INDEPENDENT DEVELOPER
+                      BACKEND &amp; DISTRIBUTED SYSTEMS ENGINEER
                     </p>
                   </div>
                 </div>
